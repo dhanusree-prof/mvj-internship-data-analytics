@@ -1,0 +1,12 @@
+
+# Raw Coffee Shop dataset
+learning-notes/Coffee Shop Sales.xlsx
+
+# Online Retail II raw dataset exports
+project1/data/*.csv
+project1/data/*.xlsx
+
+# Local SQLite database files
+project1/database/*.db
+project1/database/*.sqlite
+project1/database/*.sqlite3
